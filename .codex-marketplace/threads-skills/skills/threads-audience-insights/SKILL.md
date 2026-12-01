@@ -9,6 +9,16 @@ Turn real Threads data into a read on what is working: which posts in your niche
 
 One honest limit: Threads does not expose a usable list of who **liked** or engaged with a post. That data is cookie-gated, capped at around 100, and has no public API. So there is no engager roster here. The signal is **niche discovery + profile stats + per-post engagement counts** (likes, replies, reposts, quotes), which on Threads is what tells you whether a post traveled. A reply is the heaviest ranking signal on Threads, so replies matter more than raw likes when you read a winner.
 
+## Before you start
+
+These files are part of this skill, not background. Read them before the
+first draft (paths are from this skill's folder; in a Claude Code plugin the
+bundle root is `${CLAUDE_PLUGIN_ROOT}`):
+
+- `../../references/voice-rules.md`: the voice rules every draft follows.
+- `../../references/operating-rules.md`: the approval flow, how to run the
+  bundle's code, known gotchas.
+
 ## When to use
 
 - "What is working on Threads for [topic]" / "scan the niche for top posts"
@@ -54,7 +64,7 @@ There is intentionally no engager/liker method. Threads walls that data; do not 
 
 ## Hard rules
 
-Global voice rules: see root `SKILL.md` Voice rules. Additional skill-specific rules:
+Global voice rules: `../../references/voice-rules.md`. Additional skill-specific rules:
 
 - Be honest that there is **no engager or liker list** on Threads (cookie-gated, ~100 cap, no public API). The read is discovery + profile stats + per-post counts, not a roster of who engaged.
 - **Weight replies over likes.** A reply is the heaviest ranking signal on Threads, so a post with many replies beats one with many likes at the same total.

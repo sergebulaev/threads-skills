@@ -13,14 +13,14 @@ stories: the platform runs on conversation, and a story invites a reply where
 a claim invites a scroll. Positions still matter, but stated as yours rather
 than as a correction to the reader.
 
-> **Keep this out of git.** It holds career detail, figures, failures and named
-> people. It is a file in this repository, so a push carries it wherever you push,
-> a public fork included. Add `references/story-bank.md` to your `.gitignore`
-> before you fill it, or keep the filled copy outside the repo. Nothing here is
-> sent to us or to any service; git is the only way it travels.
+This is the blank template. Your filled copy lives in your memory folder
+(`references/memory.md`), outside the bundle, where a plugin update cannot touch
+it and git does not carry it: it holds career detail, figures, failures and named
+people. Nothing in it is sent to us or to any service.
 
 Fill it by running `threads-humanizer --mode interview`, which interviews you and writes
-this file. You can also edit it by hand at any time; the skill reads whatever is here.
+the copy in your memory folder. You can also edit that copy by hand at any time; the
+skill reads whatever is there.
 
 ## Status
 

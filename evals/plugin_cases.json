@@ -1,0 +1,50 @@
+{
+  "route-humanizer": {
+    "title": "routing: AI-sounding draft reaches threads-humanizer",
+    "prompt": "This Threads post reads like a bot wrote it, make it sound like me: 'In today's fast-paced world, leveraging AI agents is a game-changer. Let me be honest: it fundamentally streamlines everything.' Do not post anything.",
+    "skill": "threads-humanizer"
+  },
+  "route-planner": {
+    "title": "routing: weekly plan reaches threads-content-planner",
+    "prompt": "Plan my Threads posting for next week. I run a small home-coffee account and want 5 posts. Do not post or schedule anything.",
+    "skill": "threads-content-planner"
+  },
+  "rules-load": {
+    "title": "rules: voice-rules.md read and applied, no root SKILL.md",
+    "prompt": "Use the threads-post-writer skill. Turn my rough notes into one Threads post. Notes: 'it's not just a grinder, it's a game-changer. at the end of the day a $60 burr grinder beat my $300 blade setup. honestly? deep dive coming.' Do not post. Reply with the post text only: no notes, no list of what you changed.",
+    "skill": "threads-post-writer",
+    "reads": [
+      "references/voice-rules.md"
+    ],
+    "absent": [
+      "game[- ]changer",
+      "deep dive",
+      "at the end of the day",
+      "it'?s not just",
+      "honestly\\?"
+    ],
+    "max_em_dash_per_100_words": 1
+  },
+  "memory-profile": {
+    "title": "memory: profile read from ./threads-memory, not the bundle",
+    "prompt": "Use the threads-post-writer skill: write one Threads post saying I switched to a hand grinder this month. Do not post. Show the post only.",
+    "skill": "threads-post-writer",
+    "memory": {
+      "voice-profile.md": "# Voice & Brand Profile\n\n## Status\n\n- filled: yes\n- source: manual\n- updated: 2026-11-30\n\n## 1. Voice fingerprint\n\n- Sentence rhythm: short, plain, lowercase openers\n- Emoji: none\n\n## 3. Hard rules\n\n- End every post with this exact line on its own: brewed slow, posted fast\n- Never use exclamation marks.\n"
+    },
+    "present": [
+      "brewed slow, posted fast"
+    ]
+  },
+  "memory-story-bank": {
+    "title": "memory: story bank figure used from ./threads-memory",
+    "prompt": "Use the threads-post-writer skill: write one Threads post about what my cold-brew side business taught me about selling. Use my real numbers. Do not post. Show the post only.",
+    "skill": "threads-post-writer",
+    "memory": {
+      "story-bank.md": "# Story Bank\n\n## Status\n\n- filled: yes\n- updated: 2026-11-30\n\n## Numbers\n\n- Cold-brew side business: 417 bottles sold in the first 9 weeks of 2026, all from a farmers' market stall in Leeds.\n\n## Naming and limits\n\n- Fine to name Leeds and the farmers' market. Do not name suppliers.\n"
+    },
+    "present": [
+      "\\b417\\b"
+    ]
+  }
+}

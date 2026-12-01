@@ -13,6 +13,16 @@ warmer than X, so the bio should read like a person, not a company. And because 
 Threads account is stapled to an Instagram account, a strong Instagram presence
 feeds Threads discovery, so this skill checks that cross-pull too.
 
+## Before you start
+
+These files are part of this skill, not background. Read them before the
+first draft (paths are from this skill's folder; in a Claude Code plugin the
+bundle root is `${CLAUDE_PLUGIN_ROOT}`):
+
+- `../../references/voice-rules.md`: the voice rules every draft follows.
+- `../../references/operating-rules.md`: the approval flow, how to run the
+  bundle's code, known gotchas.
+
 ## When to use
 
 - User pastes their Threads profile or handle and asks for an audit
@@ -83,7 +93,7 @@ Not for writing posts (use `threads-post-writer`) or auditing a single draft
 
 ## Hard rules
 
-Global voice rules: see root `SKILL.md` Voice rules. Additional skill-specific
+Global voice rules: `../../references/voice-rules.md`. Additional skill-specific
 rules:
 
 - The bio must pass the two-second test: a stranger reading only name plus bio

@@ -10,6 +10,16 @@ conversation-first cadence Threads rewards. Threads moves fast like X and reward
 posting multiple times a day, so the plan mixes single posts, threads, and
 reply/quote-post targets.
 
+## Before you start
+
+These files are part of this skill, not background. Read them before the
+first draft (paths are from this skill's folder; in a Claude Code plugin the
+bundle root is `${CLAUDE_PLUGIN_ROOT}`):
+
+- `../../references/voice-rules.md`: the voice rules every draft follows.
+- `../../references/operating-rules.md`: the approval flow, how to run the
+  bundle's code, known gotchas.
+
 ## When to use
 
 - User asks "plan my week on Threads" or "what should I post this week"

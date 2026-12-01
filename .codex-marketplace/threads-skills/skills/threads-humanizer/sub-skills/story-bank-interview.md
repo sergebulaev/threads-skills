@@ -5,12 +5,13 @@ with a named referent, a dated moment, a claim somebody would argue with. When t
 input has none, the rule is to ask rather than invent. That ask currently happens
 on every request, unstructured, and the answers die with the session.
 
-This mode does the asking properly, once, and keeps the answers in
-`../../../references/story-bank.md`.
+This mode does the asking properly, once, and keeps the answers in the
+author's **story-bank.md**, in their memory folder (`../../../references/memory.md`),
+never inside the bundle: a plugin update replaces that folder.
 
 ## The two halves of the user model
 
-| | `references/voice-profile.md` | `references/story-bank.md` |
+| | **voice-profile.md** (memory folder) | **story-bank.md** (memory folder) |
 |---|---|---|
 | Holds | how you sound | what you have to say |
 | Built from | 3-6 posts you already wrote | an interview |
@@ -32,11 +33,14 @@ both.
 
 ### Bank (default)
 
-A broad interview filling `../../../references/story-bank.md`. Budget 20 to 40
+A broad interview filling the Story Bank. Budget 20 to 40
 minutes. Resumable: the file records which sections are thin, so a second session
 picks up there.
 
-1. **Read what exists.** If the bank has `filled: yes`, load it and interview only
+1. **Read what exists.** Run `python3 "<bundle root>/scripts/memory.py" init --plugin-data "<CLAUDE_PLUGIN_DATA path>"`
+   (the two paths in the *Before you start* block of `SKILL.md`); it creates the memory folder if needed and
+   prints the `(write)` paths.
+   Read the `story-bank (read)` path; if it has `filled: yes`, open that file and read all of it before drafting, and interview only
    the thin sections. Never re-ask something already answered; nothing kills an
    interview faster.
 2. **Open wide, not with a form.** One broad question, then follow what they get
@@ -56,7 +60,8 @@ picks up there.
    person? Those are pre-tested.
 7. **Settle naming and limits explicitly.** Who and what can appear in public, who
    cannot, what stays out entirely. Ask; do not infer.
-8. **Write the bank.** Fill the sections, keep their phrasing verbatim where it is
+8. **Write the bank** to the `story-bank (write)` path (start from the blank
+   template `../../../references/story-bank.md` if there is no copy yet). Fill the sections, keep their phrasing verbatim where it is
    vivid, set `filled: yes`, stamp the date, say which sections are still thin.
 9. **Show what it unlocks.** Name two or three specific posts the new material
    could produce, so the session ends with something rather than a filled form.
