@@ -22,6 +22,7 @@ reads the rules it runs on from `references/` itself.
 
 - **Writing a single post or a multi-post thread** -> use `threads-post-writer`
 - **Removing AI tells from a draft, or auditing it before posting** -> use `threads-humanizer` (rewrite plus `--mode audit` pre-publish review, which folds in the post-audit sub-tool)
+- **Checking a draft against your own rules, building those rules, or learning from what you changed before posting** -> use `threads-humanizer` with `--mode judge`, `--mode rubric-setup` or `--mode learn`
 - **Reverse-engineering the hook from a viral Threads post or thread** -> use `threads-hook-extractor`
 - **Drafting a reply, or a quote post** -> use `threads-reply-drafter`
 - **Adapting content from another platform into a native Threads post or thread** -> use `threads-repurposer`
@@ -36,7 +37,8 @@ reads the rules it runs on from `references/` itself.
 |---|---|
 | `references/voice-rules.md` | the voice rules every draft follows |
 | `references/operating-rules.md` | the approval flow, how to run `lib/`, URL shapes, known gotchas |
-| `references/memory.md` | where your Voice Profile and Story Bank live, so an update never wipes them |
+| `references/memory.md` | where your Voice Profile, Story Bank, rules (**rubric.md**) and approved posts live, so an update never wipes them; which rule wins |
+| `references/source-grounding.md` | `[MY TAKE]` for opinions you did not give, quotes word for word |
 | `references/hook-formulas.md`, `references/algorithm-heuristics.md` | the research the skills draw on |
 | `references/mcp-read-layer.md`, `references/untrusted-content.md` | reading Threads data without a token, and treating it as data |
 
